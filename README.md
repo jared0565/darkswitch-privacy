@@ -1,9 +1,15 @@
-# DarkSwitch privacy policy — GitHub Pages
+# DarkSwitch GitHub Pages
 
-This folder is a ready-to-publish static site. It contains:
+This folder is the published GitHub Pages site.
 
-- `index.html` — the privacy policy (self-contained; no build step, no external assets).
+- `index.html` — the privacy policy (served at the site root).
+- `home/` — the product page, with screenshots in `home/assets/`.
 - `.nojekyll` — tells GitHub Pages not to run Jekyll on these files.
+
+Published URLs:
+
+- Privacy policy: `https://jared0565.github.io/darkswitch-privacy/`
+- Product page: `https://jared0565.github.io/darkswitch-privacy/home/`
 
 ## Contact
 
