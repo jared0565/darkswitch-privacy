@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DarkSwitch Privacy Policy</title>
+<meta name="description" content="Privacy policy for the DarkSwitch Chrome extension.">
+<style>
+  :root { --bg:#121212; --fg:#e6e6e6; --muted:#a8a8a8; --accent:#8ab4ff; --line:#2a2a2a; }
+  @media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#202122; --muted:#54595d; --accent:#3366cc; --line:#eaecf0; } }
+  * { box-sizing: border-box; }
+  body { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; background: var(--bg); color: var(--fg);
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 34px 0 8px; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .rule { border-top: 1px solid var(--line); margin: 34px 0 18px; }
+  a { color: var(--accent); }
+  code { background: rgba(127,127,127,.18); padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  .contact { background: rgba(127,127,127,.10); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+  <h1>DarkSwitch Privacy Policy</h1>
+  <p class="muted">Last updated: 25 December 2026</p>
+
+  <p>DarkSwitch does not collect, store, or transmit any personal data.</p>
+
+  <h2>What the extension stores</h2>
+  <p>DarkSwitch stores a single on/off preference per website in your browser's local extension storage
+     (<code>chrome.storage.local</code>). This is a true/false value keyed by the site's hostname. It never
+     leaves your device, is not sent to any server, and is not shared with anyone.</p>
+
+  <h2>What the extension does not do</h2>
+  <ul>
+    <li>It does not make network requests.</li>
+    <li>It does not contain analytics or tracking.</li>
+    <li>It does not read, collect, or transmit the content of the pages it runs on.</li>
+    <li>It does not sell or share data with third parties.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>storage</strong> — saves your per-site on/off preference locally.</li>
+    <li><strong>activeTab</strong> — lets the toolbar popup read the current tab's domain and send the toggle to that tab when you click the icon.</li>
+    <li><strong>scripting</strong> — injects the content script into tabs that were open before the extension was installed or updated.</li>
+    <li><strong>Host access to http/https sites</strong> — the extension's only purpose is to apply a dark theme to whichever websites you enable. It changes CSS colours only on pages where you have switched it on.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p class="contact">For questions about this policy, open an issue at
+     <a href="https://github.com/jared0565/darkswitch-privacy/issues">github.com/jared0565/darkswitch-privacy/issues</a>.</p>
+
+  <div class="rule"></div>
+  <p class="muted">DarkSwitch is a Chrome extension. This page is its privacy policy.</p>
+</body>
+</html>
